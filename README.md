@@ -24,12 +24,12 @@ Only the local SQLite workflow has been exercised. Run with synthetic data.
 
 | Stage | Content | Status |
 |---|---|---|
-| 1 | Data model, 50 invoices with ground truth, MCP server, versioned approval, audit log, tests | ✅ 92 tests passing |
-| 2 | Agent with Google ADK (Gemini on Vertex AI), Claude as second configuration | ⏳ |
-| 3 | Evaluation against ground truth, both configurations compared | ⏳ |
-| 4 | Tripletex test environment as ledger backend, seeding script | ⏳ needs test account; run from a machine that can reach api-test.tripletex.tech |
-| 5 | Approval queue in the browser, Cloud Run (EU), Cloud Logging | ⏳ |
-| 6 | Test with an accountant, README, architecture diagram, demo video | ⏳ |
+| 1 | Data model, 50 invoices with ground truth, MCP server, versioned approval, audit log, tests | Done, 92 tests passing |
+| 2 | Agent with Google ADK (Gemini on Vertex AI), Claude as second configuration | Planned |
+| 3 | Evaluation against ground truth, both configurations compared | Planned |
+| 4 | Tripletex test environment as ledger backend, seeding script | Planned; needs test account; run from a machine that can reach api-test.tripletex.tech |
+| 5 | Approval queue in the browser, Cloud Run (EU), Cloud Logging | Planned |
+| 6 | Test with an accountant, README, architecture diagram, demo video | Planned |
 
 ## Architecture
 
