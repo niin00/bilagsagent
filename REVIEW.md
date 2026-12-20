@@ -1,6 +1,6 @@
 # Gjennomgang av etappe 1
 
-Denne kopien beholder det opprinnelige datasettet, alle de 77 testene og samme databaseskjema. Endringene gjelder den lokale SQLite-løsningen. De 14 nye testtilfellene ligger i `tests/test_review.py`.
+Denne kopien beholder det opprinnelige datasettet, alle de 77 testene og samme databaseskjema. Endringene gjelder den lokale SQLite-løsningen. De 14 nye testtilfellene ligger i `tests/test_review.py`. Tillegget etter kryssjekk (se nederst) gir én ekstra test i `tests/test_bilagsagent.py`. Totalt: 77 + 14 + 1 = 92 tester.
 
 ## Hva vi kunne gjenskape i originalen
 
