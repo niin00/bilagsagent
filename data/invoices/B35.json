@@ -1,0 +1,20 @@
+{
+  "id": "B35",
+  "document_type": "credit_note",
+  "supplier_name": "Bryggen Kaihotell AS",
+  "supplier_org_number": "810000024",
+  "invoice_number": "BKH-88120-K",
+  "invoice_date": "2026-11-09",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Refusjon avbestilt natt",
+      "amount_excl_vat": -1190,
+      "vat_rate": 0.12,
+      "vat": -142.8
+    }
+  ],
+  "vat_total": -142.8,
+  "total": -1332.8,
+  "note": ""
+}

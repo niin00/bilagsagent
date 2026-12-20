@@ -1,0 +1,20 @@
+{
+  "id": "B48",
+  "document_type": "invoice",
+  "supplier_name": "Allvare Bergen AS",
+  "supplier_org_number": "810000180",
+  "invoice_number": "AB-50512",
+  "invoice_date": "2026-12-12",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Diverse varer",
+      "amount_excl_vat": 2300,
+      "vat_rate": 0.25,
+      "vat": 575.0
+    }
+  ],
+  "vat_total": 575.0,
+  "total": 2875.0,
+  "note": ""
+}

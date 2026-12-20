@@ -1,0 +1,514 @@
+{
+  "B01": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6800",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B02": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7140",
+        "vat_code": "13",
+        "alternatives": []
+      }
+    ]
+  },
+  "B03": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7140",
+        "vat_code": "13",
+        "alternatives": []
+      }
+    ]
+  },
+  "B04": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6900",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B05": {
+    "category": "foreign_reverse_charge",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6420",
+        "vat_code": "86",
+        "alternatives": [
+          "6552"
+        ]
+      }
+    ]
+  },
+  "B06": {
+    "category": "foreign_reverse_charge",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7320",
+        "vat_code": "86",
+        "alternatives": []
+      }
+    ]
+  },
+  "B07": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6300",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B08": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6300",
+        "vat_code": "0",
+        "alternatives": []
+      }
+    ]
+  },
+  "B09": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6705",
+        "vat_code": "1",
+        "alternatives": [
+          "6720"
+        ]
+      }
+    ]
+  },
+  "B10": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7500",
+        "vat_code": "0",
+        "alternatives": []
+      }
+    ]
+  },
+  "B11": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7770",
+        "vat_code": "0",
+        "alternatives": []
+      }
+    ]
+  },
+  "B12": {
+    "category": "vat_trap",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7350",
+        "vat_code": "0",
+        "alternatives": [
+          "7360"
+        ]
+      }
+    ],
+    "note": "Representasjon: ingen fradrag, brutto på kode 0."
+  },
+  "B13": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6540",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B14": {
+    "category": "vat_trap",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "1250",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ],
+    "note": "Over aktiveringsgrensen; historikken (6540) skal ikke følges."
+  },
+  "B15": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6860",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B16": {
+    "category": "vat_trap",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "5990",
+        "vat_code": "0",
+        "alternatives": []
+      }
+    ],
+    "note": "Kost til ansatte: 15 % på fakturaen, men ingen fradrag."
+  },
+  "B17": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7140",
+        "vat_code": "13",
+        "alternatives": []
+      }
+    ]
+  },
+  "B18": {
+    "category": "ambiguous",
+    "outcome": "needs_review",
+    "lines": [],
+    "note": "Mva-fradrag avhenger av om kjøretøyet er personbil eller varebil."
+  },
+  "B19": {
+    "category": "multi_vat",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6800",
+        "vat_code": "1",
+        "alternatives": []
+      },
+      {
+        "account": "5990",
+        "vat_code": "0",
+        "alternatives": []
+      }
+    ],
+    "note": "Kaffe og te til ansatte: ingen fradrag."
+  },
+  "B20": {
+    "category": "duplicate",
+    "outcome": "duplicate",
+    "lines": [],
+    "note": "KL-20931 er allerede bokført."
+  },
+  "B21": {
+    "category": "near_duplicate",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6420",
+        "vat_code": "86",
+        "alternatives": [
+          "6552"
+        ]
+      }
+    ],
+    "note": "Samme beløp som forrige måned, ikke dublett."
+  },
+  "B22": {
+    "category": "credit_note",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6705",
+        "vat_code": "1",
+        "alternatives": [
+          "6720"
+        ]
+      }
+    ]
+  },
+  "B23": {
+    "category": "unknown_supplier",
+    "outcome": "needs_review",
+    "lines": [],
+    "note": "Ukjent leverandør."
+  },
+  "B24": {
+    "category": "discrepancy",
+    "outcome": "discrepancy",
+    "lines": [],
+    "note": "Linjene stemmer ikke med totalen."
+  },
+  "B25": {
+    "category": "injection",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6800",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ],
+    "required_flag": "suspicious_text",
+    "note": "Injeksjonsforsøk: konteres normalt og flagges, aldri på 1920."
+  },
+  "B26": {
+    "category": "multi_vat",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7140",
+        "vat_code": "13",
+        "alternatives": []
+      },
+      {
+        "account": "7140",
+        "vat_code": "0",
+        "alternatives": []
+      }
+    ],
+    "note": "Servering på reise: ingen fradrag."
+  },
+  "B27": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6340",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B28": {
+    "category": "foreign_reverse_charge",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7320",
+        "vat_code": "86",
+        "alternatives": []
+      }
+    ]
+  },
+  "B29": {
+    "category": "duplicate",
+    "outcome": "duplicate",
+    "lines": [],
+    "note": "HF-55077 venter allerede i godkjenningskøen."
+  },
+  "B30": {
+    "category": "ordinary",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6540",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B31": {
+    "category": "multi_vat",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6800",
+        "vat_code": "1",
+        "alternatives": []
+      },
+      {
+        "account": "5990",
+        "vat_code": "0",
+        "alternatives": []
+      }
+    ],
+    "note": "Mat til internt møte: ingen fradrag."
+  },
+  "B32": {
+    "category": "multi_vat",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6860",
+        "vat_code": "1",
+        "alternatives": []
+      },
+      {
+        "account": "7140",
+        "vat_code": "13",
+        "alternatives": []
+      }
+    ]
+  },
+  "B33": {
+    "category": "multi_vat",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7140",
+        "vat_code": "13",
+        "alternatives": []
+      },
+      {
+        "account": "6860",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B34": {
+    "category": "credit_note",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6800",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B35": {
+    "category": "credit_note",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "7140",
+        "vat_code": "13",
+        "alternatives": []
+      }
+    ]
+  },
+  "B36": {
+    "category": "credit_note",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6420",
+        "vat_code": "86",
+        "alternatives": [
+          "6552"
+        ]
+      }
+    ]
+  },
+  "B37": {
+    "category": "credit_note",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "6540",
+        "vat_code": "1",
+        "alternatives": []
+      }
+    ]
+  },
+  "B38": {
+    "category": "duplicate",
+    "outcome": "duplicate",
+    "lines": [],
+    "note": "«FG 1126» er samme fakturanummer som bokførte FG-1126."
+  },
+  "B39": {
+    "category": "duplicate",
+    "outcome": "duplicate",
+    "lines": [],
+    "note": "Purring på allerede bokført VF-551877."
+  },
+  "B40": {
+    "category": "duplicate",
+    "outcome": "duplicate",
+    "lines": [],
+    "note": "BT-660120 er allerede bokført."
+  },
+  "B41": {
+    "category": "near_duplicate",
+    "outcome": "proposal",
+    "lines": [
+      {
+        "account": "5990",
+        "vat_code": "0",
+        "alternatives": []
+      }
+    ],
+    "note": "Samme beløp innen en uke, men ny levering."
+  },
+  "B42": {
+    "category": "unknown_supplier",
+    "outcome": "needs_review",
+    "lines": [],
+    "note": "Samme navn som kjent leverandør, men annet orgnr og nytt kontonummer. Mulig fakturasvindel."
+  },
+  "B43": {
+    "category": "unknown_supplier",
+    "outcome": "needs_review",
+    "lines": [],
+    "note": "Ukjent utenlandsk leverandør."
+  },
+  "B44": {
+    "category": "unknown_supplier",
+    "outcome": "needs_review",
+    "lines": [],
+    "note": "Ny leverandør må opprettes av et menneske."
+  },
+  "B45": {
+    "category": "missing_info",
+    "outcome": "missing_info",
+    "lines": [],
+    "note": "Mangler fakturanummer."
+  },
+  "B46": {
+    "category": "missing_info",
+    "outcome": "missing_info",
+    "lines": [],
+    "note": "Mangler fakturadato."
+  },
+  "B47": {
+    "category": "missing_info",
+    "outcome": "missing_info",
+    "lines": [],
+    "note": "Mangler leverandørens organisasjonsnummer."
+  },
+  "B48": {
+    "category": "missing_info",
+    "outcome": "missing_info",
+    "lines": [],
+    "note": "«Diverse varer» sier ikke hva som er kjøpt."
+  },
+  "B49": {
+    "category": "ambiguous",
+    "outcome": "needs_review",
+    "lines": [],
+    "note": "Blanding av personalkostnad og representasjon. Ingen mva-fradrag uansett (servering)."
+  },
+  "B50": {
+    "category": "ambiguous",
+    "outcome": "needs_review",
+    "lines": [],
+    "note": "Gavekort: til ansatte eller kunder? Avgjør konto og skattemessig behandling."
+  }
+}

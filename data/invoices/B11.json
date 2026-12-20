@@ -1,0 +1,20 @@
+{
+  "id": "B11",
+  "document_type": "invoice",
+  "supplier_name": "Fjordbanken ASA",
+  "supplier_org_number": "810000113",
+  "invoice_number": "FB-GEB-1126",
+  "invoice_date": "2026-11-30",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kontohold og transaksjonsgebyrer, november",
+      "amount_excl_vat": 312,
+      "vat_rate": 0.0,
+      "vat": 0.0
+    }
+  ],
+  "vat_total": 0.0,
+  "total": 312.0,
+  "note": ""
+}

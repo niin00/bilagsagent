@@ -1,0 +1,20 @@
+{
+  "id": "B12",
+  "document_type": "invoice",
+  "supplier_name": "Smak av Bryggen AS",
+  "supplier_org_number": "810000121",
+  "invoice_number": "SB-30422",
+  "invoice_date": "2026-11-19",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Middag 6 personer, kundemøte med Havbris AS",
+      "amount_excl_vat": 4200,
+      "vat_rate": 0.25,
+      "vat": 1050.0
+    }
+  ],
+  "vat_total": 1050.0,
+  "total": 5250.0,
+  "note": ""
+}

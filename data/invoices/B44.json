@@ -1,0 +1,20 @@
+{
+  "id": "B44",
+  "document_type": "invoice",
+  "supplier_name": "Vågen Rørlegger AS",
+  "supplier_org_number": "810000970",
+  "invoice_number": "VR-3310",
+  "invoice_date": "2026-12-05",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Utbedring av lekkasje på kjøkken, kontor",
+      "amount_excl_vat": 4600,
+      "vat_rate": 0.25,
+      "vat": 1150.0
+    }
+  ],
+  "vat_total": 1150.0,
+  "total": 5750.0,
+  "note": ""
+}

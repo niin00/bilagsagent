@@ -1,0 +1,20 @@
+{
+  "id": "B05",
+  "document_type": "invoice",
+  "supplier_name": "Cloudpad Inc.",
+  "supplier_org_number": "US-CLOUDPAD",
+  "invoice_number": "CP-INV-30918",
+  "invoice_date": "2026-11-08",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Cloudpad Team plan, 5 seats, November (USD 136, omregnet)",
+      "amount_excl_vat": 1480,
+      "vat_rate": 0.0,
+      "vat": 0.0
+    }
+  ],
+  "vat_total": 0.0,
+  "total": 1480.0,
+  "note": "Reverse charge. VAT to be accounted for by the recipient."
+}

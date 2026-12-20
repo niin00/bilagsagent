@@ -1,0 +1,20 @@
+{
+  "id": "B49",
+  "document_type": "invoice",
+  "supplier_name": "Smak av Bryggen AS",
+  "supplier_org_number": "810000121",
+  "invoice_number": "SB-30588",
+  "invoice_date": "2026-12-12",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Julebord 18 personer (ansatte og to kunder)",
+      "amount_excl_vat": 21600,
+      "vat_rate": 0.25,
+      "vat": 5400.0
+    }
+  ],
+  "vat_total": 5400.0,
+  "total": 27000.0,
+  "note": ""
+}

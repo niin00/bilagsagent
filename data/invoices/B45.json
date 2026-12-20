@@ -1,0 +1,20 @@
+{
+  "id": "B45",
+  "document_type": "invoice",
+  "supplier_name": "Kontorlageret AS",
+  "supplier_org_number": "810000016",
+  "invoice_number": "",
+  "invoice_date": "2026-12-06",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Whiteboardtusjer og svamper",
+      "amount_excl_vat": 410,
+      "vat_rate": 0.25,
+      "vat": 102.5
+    }
+  ],
+  "vat_total": 102.5,
+  "total": 512.5,
+  "note": ""
+}

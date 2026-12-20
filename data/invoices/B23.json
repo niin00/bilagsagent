@@ -1,0 +1,20 @@
+{
+  "id": "B23",
+  "document_type": "invoice",
+  "supplier_name": "Nordlys Digitalbyrå AS",
+  "supplier_org_number": "810000997",
+  "invoice_number": "NDB-1001",
+  "invoice_date": "2026-11-27",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Utvikling av nettside, del 1",
+      "amount_excl_vat": 24000,
+      "vat_rate": 0.25,
+      "vat": 6000.0
+    }
+  ],
+  "vat_total": 6000.0,
+  "total": 30000.0,
+  "note": ""
+}

@@ -1,0 +1,20 @@
+{
+  "id": "B46",
+  "document_type": "invoice",
+  "supplier_name": "Kurskompaniet Vest AS",
+  "supplier_org_number": "810000148",
+  "invoice_number": "KKV-2026-351",
+  "invoice_date": "",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kurs: Mva i praksis, 1 deltaker",
+      "amount_excl_vat": 3200,
+      "vat_rate": 0.25,
+      "vat": 800.0
+    }
+  ],
+  "vat_total": 800.0,
+  "total": 4000.0,
+  "note": ""
+}

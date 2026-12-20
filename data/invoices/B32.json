@@ -1,0 +1,26 @@
+{
+  "id": "B32",
+  "document_type": "invoice",
+  "supplier_name": "Kurskompaniet Vest AS",
+  "supplier_org_number": "810000148",
+  "invoice_number": "KKV-2026-344",
+  "invoice_date": "2026-12-03",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kursavgift: Lønn og A-melding, 1 deltaker",
+      "amount_excl_vat": 3900,
+      "vat_rate": 0.25,
+      "vat": 975.0
+    },
+    {
+      "description": "Overnatting kurshotell 1 natt",
+      "amount_excl_vat": 1150,
+      "vat_rate": 0.12,
+      "vat": 138.0
+    }
+  ],
+  "vat_total": 1113.0,
+  "total": 6163.0,
+  "note": ""
+}

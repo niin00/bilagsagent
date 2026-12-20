@@ -1,0 +1,20 @@
+{
+  "id": "B07",
+  "document_type": "invoice",
+  "supplier_name": "Fjordgården Eiendom AS",
+  "supplier_org_number": "810000075",
+  "invoice_number": "FG-1226",
+  "invoice_date": "2026-11-15",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Husleie kontor, desember",
+      "amount_excl_vat": 18500,
+      "vat_rate": 0.25,
+      "vat": 4625.0
+    }
+  ],
+  "vat_total": 4625.0,
+  "total": 23125.0,
+  "note": ""
+}

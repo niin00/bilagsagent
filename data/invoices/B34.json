@@ -1,0 +1,20 @@
+{
+  "id": "B34",
+  "document_type": "credit_note",
+  "supplier_name": "Kontorlageret AS",
+  "supplier_org_number": "810000016",
+  "invoice_number": "KL-21544-K",
+  "invoice_date": "2026-11-12",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Retur: 2 pakker kopipapir",
+      "amount_excl_vat": -480,
+      "vat_rate": 0.25,
+      "vat": -120.0
+    }
+  ],
+  "vat_total": -120.0,
+  "total": -600.0,
+  "note": ""
+}

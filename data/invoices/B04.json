@@ -1,0 +1,20 @@
+{
+  "id": "B04",
+  "document_type": "invoice",
+  "supplier_name": "Nettlinje Telekom AS",
+  "supplier_org_number": "810000040",
+  "invoice_number": "NT-2026-11-0412",
+  "invoice_date": "2026-11-07",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Mobilabonnement 3 stk og bedriftsbredbånd, november",
+      "amount_excl_vat": 1150,
+      "vat_rate": 0.25,
+      "vat": 287.5
+    }
+  ],
+  "vat_total": 287.5,
+  "total": 1437.5,
+  "note": ""
+}

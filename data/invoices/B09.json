@@ -1,0 +1,20 @@
+{
+  "id": "B09",
+  "document_type": "invoice",
+  "supplier_name": "Tall og Trygghet Regnskap AS",
+  "supplier_org_number": "810000091",
+  "invoice_number": "TT-4471",
+  "invoice_date": "2026-11-17",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Regnskapsføring og forberedelse av årsavslutning, november",
+      "amount_excl_vat": 6900,
+      "vat_rate": 0.25,
+      "vat": 1725.0
+    }
+  ],
+  "vat_total": 1725.0,
+  "total": 8625.0,
+  "note": ""
+}

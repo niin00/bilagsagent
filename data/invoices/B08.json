@@ -1,0 +1,20 @@
+{
+  "id": "B08",
+  "document_type": "invoice",
+  "supplier_name": "Sandviken Lagerbygg AS",
+  "supplier_org_number": "810000083",
+  "invoice_number": "SL-0912",
+  "invoice_date": "2026-11-15",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Leie lagerbod, desember",
+      "amount_excl_vat": 4000,
+      "vat_rate": 0.0,
+      "vat": 0.0
+    }
+  ],
+  "vat_total": 0.0,
+  "total": 4000.0,
+  "note": ""
+}

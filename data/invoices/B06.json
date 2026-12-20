@@ -1,0 +1,20 @@
+{
+  "id": "B06",
+  "document_type": "invoice",
+  "supplier_name": "Adreach Ltd",
+  "supplier_org_number": "IE-ADREACH",
+  "invoice_number": "ADR-IE-77310",
+  "invoice_date": "2026-11-10",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Sponsored posts campaign, Nov",
+      "amount_excl_vat": 3200,
+      "vat_rate": 0.0,
+      "vat": 0.0
+    }
+  ],
+  "vat_total": 0.0,
+  "total": 3200.0,
+  "note": "Reverse charge. VAT to be accounted for by the recipient."
+}

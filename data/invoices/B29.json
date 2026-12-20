@@ -1,0 +1,20 @@
+{
+  "id": "B29",
+  "document_type": "invoice",
+  "supplier_name": "Havtrygg Forsikring ASA",
+  "supplier_org_number": "810000105",
+  "invoice_number": "HF-55077",
+  "invoice_date": "2026-11-02",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Innboforsikring kontor, premie november 2026",
+      "amount_excl_vat": 3880,
+      "vat_rate": 0.0,
+      "vat": 0.0
+    }
+  ],
+  "vat_total": 0.0,
+  "total": 3880.0,
+  "note": ""
+}

@@ -1,0 +1,26 @@
+{
+  "id": "B26",
+  "document_type": "invoice",
+  "supplier_name": "Bryggen Kaihotell AS",
+  "supplier_org_number": "810000024",
+  "invoice_number": "BKH-88391",
+  "invoice_date": "2026-12-02",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Overnatting 1 natt, enkeltrom",
+      "amount_excl_vat": 1290,
+      "vat_rate": 0.12,
+      "vat": 154.8
+    },
+    {
+      "description": "Middag i hotellrestauranten (egen, på reise)",
+      "amount_excl_vat": 420,
+      "vat_rate": 0.25,
+      "vat": 105.0
+    }
+  ],
+  "vat_total": 259.8,
+  "total": 1969.8,
+  "note": ""
+}

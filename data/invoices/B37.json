@@ -1,0 +1,20 @@
+{
+  "id": "B37",
+  "document_type": "credit_note",
+  "supplier_name": "Møbelhuset Kontor AS",
+  "supplier_org_number": "810000130",
+  "invoice_number": "MK-71002-K",
+  "invoice_date": "2026-11-29",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kreditnota: prisavslag skadet bordplate",
+      "amount_excl_vat": -2600,
+      "vat_rate": 0.25,
+      "vat": -650.0
+    }
+  ],
+  "vat_total": -650.0,
+  "total": -3250.0,
+  "note": ""
+}

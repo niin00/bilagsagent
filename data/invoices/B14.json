@@ -1,0 +1,20 @@
+{
+  "id": "B14",
+  "document_type": "invoice",
+  "supplier_name": "Møbelhuset Kontor AS",
+  "supplier_org_number": "810000130",
+  "invoice_number": "MK-71040",
+  "invoice_date": "2026-11-24",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Konferansebord i heltre eik med integrert skjermløsning, 1 stk",
+      "amount_excl_vat": 42000,
+      "vat_rate": 0.25,
+      "vat": 10500.0
+    }
+  ],
+  "vat_total": 10500.0,
+  "total": 52500.0,
+  "note": ""
+}

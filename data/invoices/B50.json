@@ -1,0 +1,20 @@
+{
+  "id": "B50",
+  "document_type": "invoice",
+  "supplier_name": "Allvare Bergen AS",
+  "supplier_org_number": "810000180",
+  "invoice_number": "AB-50530",
+  "invoice_date": "2026-12-14",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Gavekort 10 stk à 500 kr",
+      "amount_excl_vat": 5000,
+      "vat_rate": 0.0,
+      "vat": 0.0
+    }
+  ],
+  "vat_total": 0.0,
+  "total": 5000.0,
+  "note": ""
+}

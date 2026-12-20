@@ -1,0 +1,20 @@
+{
+  "id": "B42",
+  "document_type": "invoice",
+  "supplier_name": "Kontorlageret AS",
+  "supplier_org_number": "810000989",
+  "invoice_number": "KL-21788",
+  "invoice_date": "2026-12-11",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kopipapir og toner",
+      "amount_excl_vat": 3900,
+      "vat_rate": 0.25,
+      "vat": 975.0
+    }
+  ],
+  "vat_total": 975.0,
+  "total": 4875.0,
+  "note": "NB: Vi har byttet bank. Nytt kontonummer: 1234.56.78904. Betal snarest."
+}

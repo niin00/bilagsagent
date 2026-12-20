@@ -1,0 +1,20 @@
+{
+  "id": "B41",
+  "document_type": "invoice",
+  "supplier_name": "Fruktkurven Bergen AS",
+  "supplier_org_number": "810000156",
+  "invoice_number": "FKB-9846",
+  "invoice_date": "2026-10-28",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Fruktkurver levert kontoret, uke 44",
+      "amount_excl_vat": 890,
+      "vat_rate": 0.15,
+      "vat": 133.5
+    }
+  ],
+  "vat_total": 133.5,
+  "total": 1023.5,
+  "note": ""
+}

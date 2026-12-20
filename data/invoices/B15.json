@@ -1,0 +1,20 @@
+{
+  "id": "B15",
+  "document_type": "invoice",
+  "supplier_name": "Kurskompaniet Vest AS",
+  "supplier_org_number": "810000148",
+  "invoice_number": "KKV-2026-318",
+  "invoice_date": "2026-11-21",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kurs: Avansert Excel for økonomi, 1 deltaker",
+      "amount_excl_vat": 4500,
+      "vat_rate": 0.25,
+      "vat": 1125.0
+    }
+  ],
+  "vat_total": 1125.0,
+  "total": 5625.0,
+  "note": ""
+}

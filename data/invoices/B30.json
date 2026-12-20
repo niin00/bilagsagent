@@ -1,0 +1,20 @@
+{
+  "id": "B30",
+  "document_type": "invoice",
+  "supplier_name": "Allvare Bergen AS",
+  "supplier_org_number": "810000180",
+  "invoice_number": "AB-50402",
+  "invoice_date": "2026-12-04",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kontorstol ergonomisk 1 stk",
+      "amount_excl_vat": 3200,
+      "vat_rate": 0.25,
+      "vat": 800.0
+    }
+  ],
+  "vat_total": 800.0,
+  "total": 4000.0,
+  "note": ""
+}

@@ -1,0 +1,26 @@
+{
+  "id": "B31",
+  "document_type": "invoice",
+  "supplier_name": "Allvare Bergen AS",
+  "supplier_org_number": "810000180",
+  "invoice_number": "AB-50477",
+  "invoice_date": "2026-12-08",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kontorrekvisita: perm og arkivbokser",
+      "amount_excl_vat": 520,
+      "vat_rate": 0.25,
+      "vat": 130.0
+    },
+    {
+      "description": "Frukt og kjeks til internt møte",
+      "amount_excl_vat": 260,
+      "vat_rate": 0.15,
+      "vat": 39.0
+    }
+  ],
+  "vat_total": 169.0,
+  "total": 949.0,
+  "note": ""
+}

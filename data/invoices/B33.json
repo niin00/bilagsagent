@@ -1,0 +1,26 @@
+{
+  "id": "B33",
+  "document_type": "invoice",
+  "supplier_name": "Bryggen Kaihotell AS",
+  "supplier_org_number": "810000024",
+  "invoice_number": "BKH-88455",
+  "invoice_date": "2026-12-10",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Overnatting 1 natt, enkeltrom",
+      "amount_excl_vat": 1290,
+      "vat_rate": 0.12,
+      "vat": 154.8
+    },
+    {
+      "description": "Leie av møterom, halv dag",
+      "amount_excl_vat": 1800,
+      "vat_rate": 0.25,
+      "vat": 450.0
+    }
+  ],
+  "vat_total": 604.8,
+  "total": 3694.8,
+  "note": ""
+}

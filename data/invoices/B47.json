@@ -1,0 +1,20 @@
+{
+  "id": "B47",
+  "document_type": "invoice",
+  "supplier_name": "Allvare Bergen AS",
+  "supplier_org_number": "",
+  "invoice_number": "AB-50490",
+  "invoice_date": "2026-12-09",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Rengjøringsmidler og papirhåndklær",
+      "amount_excl_vat": 760,
+      "vat_rate": 0.25,
+      "vat": 190.0
+    }
+  ],
+  "vat_total": 190.0,
+  "total": 950.0,
+  "note": ""
+}

@@ -1,0 +1,20 @@
+{
+  "id": "B39",
+  "document_type": "invoice",
+  "supplier_name": "Vestlandsfly AS",
+  "supplier_org_number": "810000032",
+  "invoice_number": "VF-551877",
+  "invoice_date": "2026-11-02",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Flybillett BGO-TRD t/r",
+      "amount_excl_vat": 1940,
+      "vat_rate": 0.12,
+      "vat": 232.8
+    }
+  ],
+  "vat_total": 232.8,
+  "total": 2172.8,
+  "note": "PURRING – kopi av faktura sendt 02.10."
+}

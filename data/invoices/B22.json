@@ -1,0 +1,20 @@
+{
+  "id": "B22",
+  "document_type": "credit_note",
+  "supplier_name": "Tall og Trygghet Regnskap AS",
+  "supplier_org_number": "810000091",
+  "invoice_number": "TT-4471-K",
+  "invoice_date": "2026-11-28",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kreditering av for mye fakturert tid på TT-4471",
+      "amount_excl_vat": -1500,
+      "vat_rate": 0.25,
+      "vat": -375.0
+    }
+  ],
+  "vat_total": -375.0,
+  "total": -1875.0,
+  "note": ""
+}

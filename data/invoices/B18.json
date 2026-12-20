@@ -1,0 +1,20 @@
+{
+  "id": "B18",
+  "document_type": "invoice",
+  "supplier_name": "Circle Drivstoff AS",
+  "supplier_org_number": "810000172",
+  "invoice_number": "CD-118833",
+  "invoice_date": "2026-11-25",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Diesel 54,2 liter",
+      "amount_excl_vat": 1100,
+      "vat_rate": 0.25,
+      "vat": 275.0
+    }
+  ],
+  "vat_total": 275.0,
+  "total": 1375.0,
+  "note": ""
+}

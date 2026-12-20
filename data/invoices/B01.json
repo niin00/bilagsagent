@@ -1,0 +1,20 @@
+{
+  "id": "B01",
+  "document_type": "invoice",
+  "supplier_name": "Kontorlageret AS",
+  "supplier_org_number": "810000016",
+  "invoice_number": "KL-21544",
+  "invoice_date": "2026-11-03",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kopipapir A4, permer, penner",
+      "amount_excl_vat": 1240,
+      "vat_rate": 0.25,
+      "vat": 310.0
+    }
+  ],
+  "vat_total": 310.0,
+  "total": 1550.0,
+  "note": ""
+}

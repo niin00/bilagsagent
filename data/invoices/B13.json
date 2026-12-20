@@ -1,0 +1,20 @@
+{
+  "id": "B13",
+  "document_type": "invoice",
+  "supplier_name": "Møbelhuset Kontor AS",
+  "supplier_org_number": "810000130",
+  "invoice_number": "MK-71002",
+  "invoice_date": "2026-11-20",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Hev/senk-skrivebord 2 stk",
+      "amount_excl_vat": 11800,
+      "vat_rate": 0.25,
+      "vat": 2950.0
+    }
+  ],
+  "vat_total": 2950.0,
+  "total": 14750.0,
+  "note": ""
+}

@@ -1,0 +1,26 @@
+{
+  "id": "B19",
+  "document_type": "invoice",
+  "supplier_name": "Allvare Bergen AS",
+  "supplier_org_number": "810000180",
+  "invoice_number": "AB-50311",
+  "invoice_date": "2026-11-26",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Kontorrekvisita: tape, konvolutter, post-it",
+      "amount_excl_vat": 640,
+      "vat_rate": 0.25,
+      "vat": 160.0
+    },
+    {
+      "description": "Kaffe og te til kontoret",
+      "amount_excl_vat": 380,
+      "vat_rate": 0.15,
+      "vat": 57.0
+    }
+  ],
+  "vat_total": 217.0,
+  "total": 1237.0,
+  "note": ""
+}

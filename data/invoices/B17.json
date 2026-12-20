@@ -1,0 +1,20 @@
+{
+  "id": "B17",
+  "document_type": "invoice",
+  "supplier_name": "Byens Taxi Bergen AS",
+  "supplier_org_number": "810000164",
+  "invoice_number": "BT-662018",
+  "invoice_date": "2026-11-24",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Taxi Bergen sentrum - Flesland",
+      "amount_excl_vat": 420,
+      "vat_rate": 0.12,
+      "vat": 50.4
+    }
+  ],
+  "vat_total": 50.4,
+  "total": 470.4,
+  "note": ""
+}

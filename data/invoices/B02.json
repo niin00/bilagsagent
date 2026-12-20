@@ -1,0 +1,20 @@
+{
+  "id": "B02",
+  "document_type": "invoice",
+  "supplier_name": "Bryggen Kaihotell AS",
+  "supplier_org_number": "810000024",
+  "invoice_number": "BKH-88120",
+  "invoice_date": "2026-11-05",
+  "currency": "NOK",
+  "lines": [
+    {
+      "description": "Overnatting 2 netter, enkeltrom",
+      "amount_excl_vat": 2380,
+      "vat_rate": 0.12,
+      "vat": 285.6
+    }
+  ],
+  "vat_total": 285.6,
+  "total": 2665.6,
+  "note": ""
+}
